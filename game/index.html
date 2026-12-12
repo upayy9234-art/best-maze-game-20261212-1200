@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern of the Sunken Vault — a maze game</title>
+<meta name="description" content="Five procedurally-dug vault mazes: find the golden key, chart the map as you explore, outrun the sentinels, escape through the golden gate. Timed and counted.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%AE%3C/text%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; padding: 0; background: #070b18; height: 100%; }
+  body {
+    display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(1100px 640px at 50% 38%, #16203f 0%, #070b18 70%);
+    font-family: "Trebuchet MS", Verdana, sans-serif; overflow: hidden;
+  }
+  #wrap { width: min(1280px, 100vw); }
+  canvas {
+    display: block; width: 100%; height: auto; aspect-ratio: 1280 / 720;
+    border-radius: 14px; box-shadow: 0 24px 70px rgba(0,0,0,.65), 0 0 0 2px #2b3557;
+    touch-action: none; cursor: crosshair; background: #0b1020;
+  }
+  #hint {
+    color: #7f8fc0; text-align: center; font-size: 13px; padding: 10px 6px 2px;
+    letter-spacing: .02em; user-select: none;
+  }
+  #hint b { color: #f3e5c3; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Lantern of the Sunken Vault maze game"></canvas>
+  <div id="hint"><b>Enter</b> descend · <b>WASD/arrows</b> move · <b>click</b> chart a path · <b>Shift</b> sprint · <b>Space</b> dash · <b>F</b> flare · <b>H</b> help · <b>M</b> mute</div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
